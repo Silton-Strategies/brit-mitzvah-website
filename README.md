@@ -1,6 +1,6 @@
 # Your event website
 
-A private website for your family celebration, with an RSVP page, that you set up with the help of an AI assistant. This version starts from a sample bat mitzvah, and it works for a bar or bat mitzvah, a b’mitzvah (also called a brit mitzvah or bet mitzvah, for a teen or an adult of any gender), b’nai or b’not mitzvah for twins, siblings or a group of adults, or any gathering with a few events and a guest list. All the events share one time zone and one town or city line, so they should be in one place or region. Your family chooses its own wording and pronouns everywhere on the site. The site's own buttons, form questions, dates and times are in US English, with times on a 12-hour clock, like 6:30 PM.
+A private website for your family celebration, with an RSVP page, that you set up with the help of an AI assistant. This version starts from a sample bat mitzvah, and it works for a bar or bat mitzvah, a b’mitzvah (also called a brit mitzvah or bet mitzvah, for a teen or an adult of any gender), b’nai or b’not mitzvah for twins, siblings or a group of adults, or any gathering with a few events and a guest list. All the events share one time zone and one town or city line, so they should be in one place or region. Your family chooses the wording and pronouns on your pages, in your names and in your events. The site's own buttons, form questions and messages are fixed, and some speak as more than one host to a household, like “We can’t wait to celebrate with you.” They, and the dates and times, are in US English, with times on a 12-hour clock, like 6:30 PM.
 
 You don't need to know how to code. You tell your AI assistant what you want in plain words, and it makes the changes. These guides show you what to ask for at every step.
 
@@ -25,7 +25,7 @@ See how the site looks before you set anything up. Each kit has a preview built 
 - [Mitzvah preview](https://silton-strategies.github.io/brit-mitzvah-website/)
 - [Wedding preview](https://silton-strategies.github.io/wedding-website/)
 
-Each preview shows the sign-in page, the help and contact page, one household's personal invitation and reply form, the guest pages with their events and calendar files, and the hosts' **Replies**, **Guest list** and **Settings** pages. They're read-only copies. Nothing can be typed, sent, uploaded or downloaded there, so signing in, replying and admin changes don't work, and nothing you type is saved or sent anywhere. The sign-in page's **Enter** button just opens the guest pages.
+Each preview shows the sign-in page, the help and contact page, one household's personal invitation and reply form, the guest pages with their events and calendar files, and the hosts' **Replies**, **Guest list** and **Settings** pages. They're read-only copies. You can't sign in, reply, upload or change anything there, and nothing you type is saved or sent anywhere. The sign-in page's **Enter** button just opens the guest pages. You can still open or save its calendar files, photos and the guest list's sheet template, and an email or phone link opens your own mail or phone app. All of them hold only the sample's made-up details.
 
 ## What you need
 
@@ -106,3 +106,5 @@ Guests' names, emails and phone numbers live only in your Cloudflare database, n
 - [SECURITY.md](SECURITY.md) explains what the site protects and how to report a security problem privately.
 
 This kit is free to use and change under the [MIT License](LICENSE).
+
+**Third-party parts.** The site bundles five fonts from the Fontsource packages `@fontsource-variable/fraunces`, `@fontsource-variable/source-sans-3`, `@fontsource-variable/inter`, `@fontsource-variable/bricolage-grotesque` and `@fontsource/frank-ruhl-libre`: Fraunces, Source Sans 3, Inter, Bricolage Grotesque and Frank Ruhl Libre. Each font is shared under the [SIL Open Font License 1.1](https://openfontlicense.org), which allows using and sharing it on a website, and each package's own `LICENSE` file says so. The kit's other packages, listed in `package.json`, keep their own licenses.

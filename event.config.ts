@@ -51,7 +51,7 @@ export default {
       // Lets someone who has only the shared password say whether they’re coming to this one event.
       openRsvp: true,
       // Many synagogues don't stream on Shabbat, so the sample leaves this off. Set it to true only
-      // once your synagogue says yes, and change the online answer in content/pages/faq.md to match.
+      // once your synagogue says yes, and change the online answer in content/pages/what-to-expect.md to match.
       livestream: false,
       maps: false,
       note: 'A kiddush lunch follows in the social hall.',

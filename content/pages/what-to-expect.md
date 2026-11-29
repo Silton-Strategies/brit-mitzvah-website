@@ -38,6 +38,22 @@ Dressy, the way you'd dress for a daytime wedding. Many people cover their shoul
 - If you hear "mazel tov," it means "congratulations." Feel free to say it to Avery and the family.
 - After the service comes kiddush, the blessing over wine, then a blessing over challah and lunch in the social hall. Everyone at the service is welcome.
 
+## Bringing children
+
+<!-- Hosts: keep this answer in line with rsvp.askChildren in event.config.ts. When it's true, the shared-password form asks how many children are coming to the service, so this page shouldn't say otherwise. The children answer for an invite-only event goes on that event's own page, like evening.md. This note doesn't show on the page. -->
+
+Children are welcome at the service.
+
+## Gifts
+
+Please don't bring gifts or cards to the synagogue on Shabbat, since many people there don't carry or write on that day. A card given to us another day is just as welcome.
+
+## If you can't be there
+
+<!-- Hosts: these answers are samples. Many synagogues don't stream on Shabbat, or stream only through their own system, so ask before you keep this answer. If you will stream, set livestream: true on the service in event.config.ts and at the top of this page, and rewrite this answer to say so. Many congregations allow no photos in the sanctuary on Shabbat, as this page says above, so promise only photos you'll have. If you'd like pictures of your child with the Torah, ask your synagogue about a photo session on a weekday beforehand. This note doesn't show on the page. -->
+
+We're not streaming the service. We'll share a few family photos afterward.
+
 ## Getting there
 
 <!-- Hosts: once your synagogue has confirmed the entrance and the seating, add a sentence here, like "The main entrance has a ramp, and there are wheelchair spaces at the end of several rows." Leave it out until then. Replace the sample parking with yours too. This note doesn't show on the page. -->
