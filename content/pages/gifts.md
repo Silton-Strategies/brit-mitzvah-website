@@ -12,8 +12,8 @@ for: [shabbat, party]
 Your presence is the best gift. If you'd like to give something, here are a few ideas Avery chose.
 
 - **A gift for Avery:** many guests give in multiples of 18. In Hebrew, 18 is the number value of chai, the word for life. Any amount is lovely.
-- **Tzedakah (giving to charity):** a gift to the Quillmere Community Garden, Avery's mitzvah project, helps grow food for the pantry.
+- **Tzedakah (giving to charity):** [a gift to the Quillmere Community Garden](https://example.com/give), Avery's mitzvah project, helps grow food for the pantry.
 
-<!-- Hosts: add the link to give to your child's mitzvah project here, with words that make sense on their own, like [Give to the Quillmere Community Garden](https://example.com). This note doesn't show on the page. -->
+<!-- Hosts: the sample's link goes to example.com, a stand-in address. Put the page where guests can give to your child's mitzvah project there, or take out that idea. This note doesn't show on the page. -->
 
 A card given to us after Shabbat is perfect.

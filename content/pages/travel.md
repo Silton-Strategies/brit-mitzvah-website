@@ -15,7 +15,7 @@ We're so glad you're making the trip.
 A few hotels downtown are a short drive from the synagogue.
 
 - **The Quillmere Inn:** quiet, with a free breakfast.
-- **Harbor Street Hotel:** in the middle of downtown, near restaurants and shops.
+- **The Quillmere Wharf Hotel:** in the middle of downtown, near restaurants and shops.
 
 If you're walking to the synagogue on Shabbat, the Quillmere Inn is the closer of the two, about a 20-minute walk.
 

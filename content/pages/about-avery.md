@@ -16,6 +16,6 @@ For her bat mitzvah, Avery is reading from the Torah portion for that Shabbat, t
 
 ## Avery's mitzvah project
 
-Over the past year Avery has raised money for the Quillmere Community Garden, which grows vegetables for the local food pantry. If you'd like to support it, you can give to the garden directly.
+Over the past year Avery has raised money for the Quillmere Community Garden, which grows vegetables for the local food pantry. If you'd like to support it, you can [give to the community garden](https://example.com/give).
 
-<!-- Hosts: the project is a sample. If you keep the sentence about giving, link it to the project's own page, with words that make sense on their own, like [give to the community garden](https://example.com/give). Congregants with only the shared password read this page and never see gifts.md, so this page is their only way to give. If you'd rather not ask, delete that sentence. This note doesn't show on the page. -->
+<!-- Hosts: the project is a sample. The sample's link goes to example.com, a stand-in address. If you keep the sentence about giving, put the project's own page there, and keep link words that make sense on their own. Congregants with only the shared password read this page and never see gifts.md, so this page is their only way to give. If you'd rather not ask, delete that sentence. This note doesn't show on the page. -->

@@ -30,6 +30,6 @@ Please don't bring gifts or cards to the synagogue on Shabbat, since many people
 
 ## Who do I ask if something here is wrong?
 
-Reach out to Dana or Chris. The [Lost your link](/lost-link/) page has our email or phone number. We'd rather hear from you than have you guess.
+Reach out to Dana or Chris. The [Help and contact](/lost-link/) page has our email or phone number. We'd rather hear from you than have you guess.
 
-<!-- Hosts: a page can't show your email or phone number, because the privacy check stops a deploy that has one in your files. Type one in admin Settings, under "How guests can reach you". Signed-in guests then see it on the Lost your link page, and wherever the site asks them to get in touch. Until you do, those places show only the names in contact in event.config.ts, so change this answer if you leave the box empty. This note doesn't show on the page. -->
+<!-- Hosts: a page can't show your email or phone number, because the privacy check stops a deploy that has one in your files. Type one in admin Settings, under "How guests can reach you". Signed-in guests then see it on the Help and contact page, and wherever the site asks them to get in touch. Until you do, those places show only the names in contact in event.config.ts, so change this answer if you leave the box empty. This note doesn't show on the page. -->

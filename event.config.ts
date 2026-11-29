@@ -46,7 +46,7 @@ export default {
       time: '10:00',
       endTime: '12:30',
       place: 'Quillmere Hebrew Congregation',
-      address: ['100 Willow Lane', 'Quillmere'],
+      address: ['100 Quillmere Avenue', 'Quillmere'],
       public: true,
       // Lets someone who has only the shared password say whether they’re coming to this one event.
       openRsvp: true,
@@ -59,21 +59,22 @@ export default {
     {
       slug: 'party',
       title: 'Evening Celebration',
-      label: 'Saturday night',
-      date: '2027-05-15',
-      // Shabbat ends at nightfall, not at sunset. That is usually 40 to 75 minutes after sunset,
-      // and the time changes with your city and the season. Ask your rabbi, or look up the Havdalah
-      // time for your date and place on a Jewish calendar. Guests who keep Shabbat leave home only
-      // after that time, so start late enough for them to get there, often 45 minutes to an hour later.
-      // The sample date falls during the Omer, when some families and guests avoid music and dancing.
-      // If yours does too, ask your rabbi (guide 6, "Your events").
-      time: '21:30',
-      endTime: '00:00',
+      label: 'Sunday evening',
+      date: '2027-05-16',
+      // A Saturday night party starts only after Shabbat ends at nightfall, not at sunset. In late spring
+      // and summer that is often after 9 PM, and later still the further north you live, which is late for
+      // a party with children. So the sample holds it on Sunday. For a Saturday night party, ask your rabbi,
+      // or look up the Havdalah time for your date and place on a Jewish calendar. Guests who keep Shabbat
+      // leave home only after that time, so start late enough for them to get there, often 45 minutes to an
+      // hour later. The sample date falls during the Omer, when some families and guests avoid music and
+      // dancing. If yours does too, ask your rabbi (guide 6, "Your events").
+      time: '17:00',
+      endTime: '21:00',
       place: 'The Quillmere Boathouse',
-      address: ['250 Harbor Street', 'Quillmere'],
+      address: ['250 Quillmere Wharf', 'Quillmere'],
       maps: false,
       // Sample dress code. Put yours here and on the page content/pages/evening.md.
-      note: 'Havdalah, then dinner, dancing and dessert. Cocktail attire.',
+      note: 'Dinner, dancing and dessert. Cocktail attire.',
     },
   ],
 

@@ -7,9 +7,9 @@ order: 25
 for: [party]
 ---
 
-<!-- Hosts: this page only shows for households invited to the party. The shared guest password never sees it. The dress code, the children answer, the card table, the parking, the coat check and the list of ride services are samples and promises. Change them to yours, or remove any you won't have, and keep the dress code the same as the party's note in event.config.ts. Guests who keep kosher will want to know about the food, so say whether it's kosher and who supervises it, or that it isn't, and what they can eat. This note doesn't show on the page. -->
+<!-- Hosts: this page only shows for households invited to the party. The shared guest password never sees it. The dress code, the children answer, the card table, the parking, the coat check and the list of ride services are samples and promises. Change them to yours, or remove any you won't have, and keep the dress code the same as the party's note in event.config.ts. The sample party is on a Sunday. If yours is on Saturday night, you might open it with Havdalah, the short ceremony that closes Shabbat with a braided candle, spices and a cup of wine, and say so here. Guests who keep kosher will want to know about the food, so say whether it's kosher and who supervises it, or that it isn't, and what they can eat. This note doesn't show on the page. -->
 
-We'll begin after Shabbat ends, with Havdalah, the short ceremony that closes Shabbat with a braided candle, spices and a cup of wine.
+Come celebrate with us over dinner, dancing and dessert.
 
 ## What to wear
 
@@ -21,7 +21,7 @@ Your RSVP lists everyone in your household we invited to the evening.
 
 ## Gifts
 
-Shabbat is over by then, so if you'd like to bring a card, there's a table for it by the door.
+If you'd like to bring a card, there's a table for it by the door.
 
 ## Getting home
 

@@ -42,4 +42,4 @@ Dressy, the way you'd dress for a daytime wedding. Many people cover their shoul
 
 <!-- Hosts: once your synagogue has confirmed the entrance and the seating, add a sentence here, like "The main entrance has a ramp, and there are wheelchair spaces at the end of several rows." Leave it out until then. Replace the sample parking with yours too. This note doesn't show on the page. -->
 
-Quillmere Hebrew Congregation has a parking lot behind the building, with more parking on Willow Lane. If you need a step-free way in or a wheelchair space, check the accessibility box on your RSVP and tell us what you need, or get in touch with us. The [Lost your link](/lost-link/) page has how. We'll let you know what's possible, or how we can help.
+Quillmere Hebrew Congregation has a parking lot behind the building, with more parking on Quillmere Avenue. If you need a step-free way in or a wheelchair space, check the accessibility box on your RSVP and tell us what you need, or get in touch with us. The [Help and contact](/lost-link/) page has how. We'll let you know what's possible, or how we can help.
