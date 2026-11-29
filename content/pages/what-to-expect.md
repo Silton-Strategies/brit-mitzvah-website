@@ -1,36 +1,45 @@
 ---
+sample: true  # The kit's sample page. Read it through, make every word yours, then delete this line.
 title: What to expect
 label: A guide for guests
 menu: Guide
 order: 20
 for: [service]
-livestream: true
 ---
 
-Whether this is your first bat mitzvah or your fiftieth, here's what the morning will look like.
+<!-- Hosts: customs differ from one congregation to another. Check every detail on this page with your rabbi or synagogue office, and change it to match. Who takes each honor, whether there is a candy toss, what guests wear on their heads, the phone rule and how long the service runs all differ by movement and by congregation. This note doesn't show on the page. -->
+
+Whether this is your first bat mitzvah or your fiftieth, here's what we're planning at this service. Every congregation has its own customs, and these are the ones at Quillmere Hebrew Congregation.
 
 ## The service
 
+<!-- Hosts: the sample service runs about two and a half hours. Ask your synagogue how long yours runs. This note doesn't show on the page. -->
+
 The service lasts about two and a half hours. The start time is on the home page. If you arrive after it begins, wait at the door for an usher, who will show you in at a quiet moment and hand you a prayer book.
 
-Much of the service is in Hebrew, with English alongside. You're welcome to follow along, sing, or just listen. Nobody will ask you to read or do anything.
+Much of the service is in Hebrew, with English alongside. You're welcome to follow along, sing, or just listen. Unless we've asked you ahead of time to take an honor, nobody will ask you to read or do anything. When the congregation stands, you're welcome to stand too, or to stay seated if that's easier.
 
 ## The big moments
 
 - **The Torah reading:** Avery chants from the Torah, the scroll that holds the first five books of the Hebrew Bible. This is the heart of the morning.
 - **The d'var Torah:** Avery gives a short talk about what her reading means to her.
-- **Family blessings:** Family members are called up for an aliyah, the honor of saying a blessing before and after part of the Torah reading. At the end, the congregation may toss soft candies to wish Avery a sweet life.
+- **Honors for family and friends:** Some relatives are called up for an aliyah, the honor of saying a blessing before and after part of the Torah reading. Other family and friends may open the ark, where the Torah is kept, or read a prayer in English. We'll ask everyone taking an honor before the day.
+- **Candy:** At our congregation, when Avery finishes her reading, people toss soft candies toward the front to wish her a sweet life. Little ones are welcome to gather them up.
 
 ## What to wear
 
-Dressy, the way you'd dress for a daytime wedding. Many people cover their shoulders in the sanctuary. You'll find kippot (small head coverings) at the door, and anyone is welcome to wear one. You'll also see some people in a tallit, a prayer shawl. That's only for Jewish guests, so there's no need to take one.
+<!-- Hosts: the dress code and head-covering custom below are samples. Write the ones your synagogue asks for. This note doesn't show on the page. -->
+
+Dressy, the way you'd dress for a daytime wedding. Many people cover their shoulders in the sanctuary. You'll find kippot (small head coverings) at the door. In our sanctuary men are asked to wear one, and anyone else is welcome to. You may also see people wearing a tallit, a prayer shawl that many Jewish adults wear at morning services. Guests who aren't Jewish don't wear one. If you're unsure what to wear or do, please ask an usher.
 
 ## A few customs
 
-- Please silence your phone and keep it put away. Photos and phone use aren't allowed in the sanctuary on Shabbat.
-- If you hear "mazel tov," it means "congratulations." Say it back as often as you like.
-- A kiddush lunch follows in the social hall, and everyone at the service is welcome.
+- Please silence your phone and keep it put away. Our congregation asks that there be no photos or phone use in the sanctuary on Shabbat.
+- If you hear "mazel tov," it means "congratulations." Feel free to say it to Avery and the family.
+- After the service comes kiddush, the blessing over wine, then a blessing over challah and lunch in the social hall. Everyone at the service is welcome.
 
 ## Getting there
 
-Congregation Beit Lev has a parking lot behind the building, with more parking on Willow Lane. The main entrance has a ramp, and the sanctuary has seats with extra legroom near the back.
+<!-- Hosts: once your synagogue has confirmed the entrance and the seating, add a sentence here, like "The main entrance has a ramp, and there are wheelchair spaces at the end of several rows." Leave it out until then. Replace the sample parking with yours too. This note doesn't show on the page. -->
+
+Quillmere Hebrew Congregation has a parking lot behind the building, with more parking on Willow Lane. If you need a step-free way in or a wheelchair space, check the accessibility box on your RSVP and tell us what you need, or get in touch with us. The [Lost your link](/lost-link/) page has how. We'll let you know what's possible, or how we can help.

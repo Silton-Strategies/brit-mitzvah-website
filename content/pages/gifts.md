@@ -1,13 +1,19 @@
 ---
+sample: true  # The kit's sample page. Read it through, make every word yours, then delete this line.
 title: Gifts
 label: If you'd like
 menu: Gifts
 order: 40
+for: [shabbat, party]
 ---
+
+<!-- Hosts: the for: line keeps this page to households invited to the Shabbat dinner or the party. Guests with only the shared password, who may be a whole congregation reading a newsletter, never see it, and the line about gifts on Shabbat is on the Questions page, which everyone reads. Put your own invite-only event slugs in for:. If you'd rather every guest saw this page, delete the for: line, and don't mention an invite-only event here. The ideas below are samples. Keep the ones that fit your family. Only households invited to the Shabbat dinner see your home address, so the sample doesn't ask for cards by mail. If you'd like them, add a mailing address here that's fine to keep in your files, like a post office box, since a home address belongs only on the admin Settings page. This note doesn't show on the page. -->
 
 Your presence is the best gift. If you'd like to give something, here are a few ideas Avery chose.
 
-- **Her mitzvah project:** a gift to the Riverbend Community Garden helps grow food for the pantry.
-- **Tzedakah:** many guests give in multiples of 18, a number that stands for "life" in Hebrew. Any amount is lovely.
+- **A gift for Avery:** many guests give in multiples of 18. In Hebrew, 18 is the number value of chai, the word for life. Any amount is lovely.
+- **Tzedakah (giving to charity):** a gift to the Quillmere Community Garden, Avery's mitzvah project, helps grow food for the pantry.
 
-There's no need to bring a gift to the service. Please don't bring anything to the synagogue on Shabbat, since many people there don't carry money or write on that day. A card mailed to our home or given to us later is perfect.
+<!-- Hosts: add the link to give to your child's mitzvah project here, with words that make sense on their own, like [Give to the Quillmere Community Garden](https://example.com). This note doesn't show on the page. -->
+
+A card given to us after Shabbat is perfect.
