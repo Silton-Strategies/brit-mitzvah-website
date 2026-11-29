@@ -46,11 +46,13 @@ Children are welcome at the service.
 
 ## Gifts
 
-Please don't bring gifts or cards to the synagogue on Shabbat, since many people there don't carry or write on that day. A card given to us another day is just as welcome.
+<!-- Hosts: some guests on this page are invited only to the service and have no other day with you, and your pages give no mailing address. So the sample points them to the Help and contact page rather than asking for a card on another day. This note doesn't show on the page. -->
+
+Please don't bring gifts or cards to the synagogue on Shabbat, since many people there don't carry or write on that day. If you'd like to send Avery a few words, the [Help and contact](/lost-link/) page has how to reach us.
 
 ## If you can't be there
 
-<!-- Hosts: these answers are samples. Many synagogues don't stream on Shabbat, or stream only through their own system, so ask before you keep this answer. If you will stream, set livestream: true on the service in event.config.ts and at the top of this page, and rewrite this answer to say so. Many congregations allow no photos in the sanctuary on Shabbat, as this page says above, so promise only photos you'll have. If you'd like pictures of your child with the Torah, ask your synagogue about a photo session on a weekday beforehand. This note doesn't show on the page. -->
+<!-- Hosts: these answers are samples. Many synagogues don't stream on Shabbat, or stream only through their own system, so ask before you keep this answer. If you will stream, set livestream: true on the service in event.config.ts, so the home page shows the link beside the service to the guests who see it. Leave livestream off at the top of this page, because the link would then show twice, and rewrite this answer to say the home page has the link. Many congregations allow no photos in the sanctuary on Shabbat, as this page says above, so promise only photos you'll have. If you'd like pictures of your child with the Torah, ask your synagogue about a photo session on a weekday beforehand. This note doesn't show on the page. -->
 
 We're not streaming the service. We'll share a few family photos afterward.
 
@@ -58,4 +60,4 @@ We're not streaming the service. We'll share a few family photos afterward.
 
 <!-- Hosts: once your synagogue has confirmed the entrance and the seating, add a sentence here, like "The main entrance has a ramp, and there are wheelchair spaces at the end of several rows." Leave it out until then. Replace the sample parking with yours too. This note doesn't show on the page. -->
 
-Quillmere Hebrew Congregation has a parking lot behind the building, with more parking on Quillmere Avenue. If you need a step-free way in or a wheelchair space, check the accessibility box on your RSVP and tell us what you need, or get in touch with us. The [Help and contact](/lost-link/) page has how. We'll let you know what's possible, or how we can help.
+Quillmere Hebrew Congregation has a parking lot behind the building, with more parking on Quillmere Avenue. If you're walking on Shabbat, the Quillmere Inn is the closer of the two hotels on the Travel page, about a 20-minute walk. If you need a step-free way in or a wheelchair space, check the accessibility box on your RSVP and tell us what you need, or get in touch with us. The [Help and contact](/lost-link/) page has how. We'll let you know what's possible, or how we can help.

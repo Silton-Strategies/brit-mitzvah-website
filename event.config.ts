@@ -12,11 +12,12 @@ export default {
   kind: 'brit-mitzvah',
   siteName: 'Avery’s Bat Mitzvah',
   siteNameLines: ['Avery’s', 'Bat Mitzvah'],
-  // Sample wording. For a teen of any gender you might write "our child" and "as a b'mitzvah"
-  // (also called a brit mitzvah or bet mitzvah). For an adult, "Please join us as" followed by their name works.
-  // Ask your rabbi which words your congregation uses. Every signed-in guest reads this line, so if some
-  // households are invited only to the party, word it to welcome them too, without asking them to the service.
-  hero: { before: 'Please join us as our daughter', name: 'Avery Rose Goldman', after: 'is called to the Torah as a bat mitzvah' },
+  // Sample wording. Every signed-in guest reads this line, so it welcomes households invited only to the party
+  // too, without asking them to the service. If every household is invited to the service, "is called to the
+  // Torah as a bat mitzvah" fits too. For a teen of any gender you might write "our child" and "becomes a
+  // b'mitzvah" (also called a brit mitzvah or bet mitzvah). For an adult, "Please join us as" followed by their
+  // name works. Ask your rabbi which words your congregation uses.
+  hero: { before: 'Please join us as our daughter', name: 'Avery Rose Goldman', after: 'becomes a bat mitzvah' },
   hosts: 'Dana and Chris',
   contact: 'Dana or Chris',
   placeLine: 'Quillmere',

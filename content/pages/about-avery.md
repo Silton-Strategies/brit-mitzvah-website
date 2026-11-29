@@ -10,9 +10,9 @@ order: 10
 
 Avery plays the cello, bakes the family's favorite lemon cake, and has read every mystery in the library twice.
 
-<!-- Hosts: everyone with the shared guest password can read this page, and that password may reach your whole community, through a newsletter or a forwarded email. Leave out your child's school, grade, teams, a place they go every week and anything else that tells a stranger where to find them, or add for: with your invite-only events to keep the page to invited households. The photo, the hobbies and the project here are samples. Use a photo of your own, and describe it in the square brackets, because that's what a guest who uses a screen reader hears. Name the Torah portion for your date. Your rabbi or a Jewish calendar can tell you which one it is. The portion can differ in Israel and outside it, and some congregations read only part of it. This note doesn't show on the page. -->
+<!-- Hosts: everyone with the shared guest password can read this page, and that password may reach your whole community, through a newsletter or a forwarded email. Leave out your child's school, grade, teams, a place they go every week and anything else that tells a stranger where to find them, or add for: with your invite-only events to keep the page to invited households. The photo, the hobbies and the project here are samples. Use a photo of your own, and describe it in the square brackets, because that's what a guest who uses a screen reader hears. Households invited only to the party read this page too, so describe what your child has been learning, and keep the service's details on what-to-expect.md, which only service guests read. Name the Torah portion for your date. Your rabbi or a Jewish calendar can tell you which one it is. The portion can differ in Israel and outside it, and some congregations read only part of it. This note doesn't show on the page. -->
 
-For her bat mitzvah, Avery is reading from the Torah portion for that Shabbat, the part of the Torah set for that week of the year. She'll share what it means to her in a short talk called a d'var Torah.
+For her bat mitzvah, Avery has been learning to chant her Torah portion, the part of the Torah read that week, and writing a short talk about it called a d'var Torah.
 
 ## Avery's mitzvah project
 
