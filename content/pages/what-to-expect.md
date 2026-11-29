@@ -46,7 +46,7 @@ Children are welcome at the service.
 
 ## Gifts
 
-<!-- Hosts: some guests on this page are invited only to the service and have no other day with you, and your pages give no mailing address. So the sample points them to the Help and contact page rather than asking for a card on another day. This note doesn't show on the page. -->
+<!-- Hosts: some guests on this page are invited only to the service and have no other day with you, and your pages give no mailing address. So the sample points them to the Help and contact page rather than asking for a card on another day. That page shows your email or phone number only once you type it in admin Settings, under "How guests can reach you". Until then it shows only the names in contact in event.config.ts, so type yours there, or change this line. This note doesn't show on the page. -->
 
 Please don't bring gifts or cards to the synagogue on Shabbat, since many people there don't carry or write on that day. If you'd like to send Avery a few words, the [Help and contact](/lost-link/) page has how to reach us.
 
@@ -58,6 +58,6 @@ We're not streaming the service. We'll share a few family photos afterward.
 
 ## Getting there
 
-<!-- Hosts: once your synagogue has confirmed the entrance and the seating, add a sentence here, like "The main entrance has a ramp, and there are wheelchair spaces at the end of several rows." Leave it out until then. Replace the sample parking with yours too. This note doesn't show on the page. -->
+<!-- Hosts: once your synagogue has confirmed the entrance and the seating, add a sentence here, like "The main entrance has a ramp, and there are wheelchair spaces at the end of several rows." Leave it out until then. Replace the sample parking with yours too. The Help and contact page shows how to reach you only once you type your email or phone number in admin Settings, so type it there, or change this answer. This note doesn't show on the page. -->
 
-Quillmere Hebrew Congregation has a parking lot behind the building, with more parking on Quillmere Avenue. If you're walking on Shabbat, the Quillmere Inn is the closer of the two hotels on the Travel page, about a 20-minute walk. If you need a step-free way in or a wheelchair space, check the accessibility box on your RSVP and tell us what you need, or get in touch with us. The [Help and contact](/lost-link/) page has how. We'll let you know what's possible, or how we can help.
+Quillmere Hebrew Congregation has a parking lot behind the building, with more parking on Quillmere Avenue. If you're walking on Shabbat, the Quillmere Inn is the closer of the two hotels on the Travel page, about a 20-minute walk. If you need a step-free way in or a wheelchair space, check the dietary or accessibility box on your RSVP and tell us what you need, or get in touch with us. The [Help and contact](/lost-link/) page has how. We'll let you know what's possible, or how we can help.
