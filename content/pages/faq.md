@@ -16,7 +16,7 @@ We'll miss you. Please tell us on your RSVP, and we'd love to hear from you. The
 
 Check the dietary or accessibility box on your RSVP and tell us what you need in the box that opens, or get in touch with us. We'll let you know what's possible, or how we can help.
 
-<!-- Hosts: once your synagogue has confirmed the entrance and the seating, add a sentence here, like "The main entrance has a ramp, and there are wheelchair spaces at the end of several rows." Leave it out until then, so no guest counts on a route nobody checked. This note doesn't show on the page. -->
+<!-- Hosts: once your synagogue or venue has confirmed the entrance and the seating, add a sentence here, like "The main entrance has a ramp, and there are wheelchair spaces at the end of several rows." Leave it out until then, so no guest counts on a route nobody checked. This note doesn't show on the page. -->
 
 ## Who do I ask if something here is wrong?
 

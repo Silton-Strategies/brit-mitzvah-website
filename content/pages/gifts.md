@@ -16,4 +16,4 @@ Your presence is the best gift. If you'd like to give something, here are a few 
 
 <!-- Hosts: the sample's link goes to example.com, a stand-in address. Put the page where guests can give to your child's mitzvah project there, or take out that idea. This note doesn't show on the page. -->
 
-A card given to us after Shabbat is perfect.
+A card given to us after Shabbat is perfect. Shabbat, the Jewish day of rest, runs from sunset on Friday to nightfall on Saturday, and many people don't carry or write on it, so Saturday night or later is a good time.

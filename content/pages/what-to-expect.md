@@ -7,9 +7,9 @@ order: 20
 for: [service]
 ---
 
-<!-- Hosts: customs differ from one congregation to another. Check every detail on this page with your rabbi or synagogue office, and change it to match. Who takes each honor, whether there is a candy toss, what guests wear on their heads, the phone rule and how long the service runs all differ by movement and by congregation. This note doesn't show on the page. -->
+<!-- Hosts: customs differ from one congregation to another. Check every detail on this page with your rabbi, cantor, tutor or synagogue office, and change it to match. If there's no Torah reading, the service isn't on Shabbat morning, or you don't have a rabbi, rewrite The big moments around what will happen, and check it with your tutor, cantor or community leader. A Saturday afternoon service that ends with Havdalah, a Monday or Thursday morning reading, a humanistic ceremony and a celebration in Israel each look different. Who takes each honor, whether there is a candy toss, what guests wear on their heads, the phone rule and how long the service runs all differ by movement and by congregation. This note doesn't show on the page. -->
 
-Whether this is your first bat mitzvah or your fiftieth, here's what we're planning at this service. Every congregation has its own customs, and these are the ones at Quillmere Hebrew Congregation.
+Whether this is your first bat mitzvah or your fiftieth, here's what we're planning at this service. A bat mitzvah marks the time when a Jewish young person, often at 12 or 13, takes on the responsibilities of Jewish adult life, and many mark it by leading part of a service. Ours is on Shabbat, the Jewish day of rest, which runs from sunset on Friday to nightfall on Saturday. Every congregation has its own customs, and these are the ones at Quillmere Hebrew Congregation.
 
 ## The service
 
@@ -28,15 +28,15 @@ Much of the service is in Hebrew, with English alongside. You're welcome to foll
 
 ## What to wear
 
-<!-- Hosts: the dress code and head-covering custom below are samples. Write the ones your synagogue asks for. This note doesn't show on the page. -->
+<!-- Hosts: the dress code and head-covering custom below are samples. Write the ones your synagogue asks for, for women too, since some congregations ask married women, or anyone going up to read, to cover their hair or wear a kippah or hat. Who wears a tallit differs as well. This note doesn't show on the page. -->
 
-Dressy, the way you'd dress for a daytime wedding. Many people cover their shoulders in the sanctuary. You'll find kippot (small head coverings) at the door. In our sanctuary men are asked to wear one, and anyone else is welcome to. You may also see people wearing a tallit, a prayer shawl that many Jewish adults wear at morning services. Guests who aren't Jewish don't wear one. If you're unsure what to wear or do, please ask an usher.
+Dressy, the way you'd dress for a daytime wedding. Many people cover their shoulders in the sanctuary. You'll find kippot (small head coverings) at the door. In our sanctuary men are asked to wear one, and anyone else is welcome to. You may also see people wearing a tallit, a prayer shawl worn at morning services. In many congregations only Jewish adults wear one, and an usher can tell you ours. If you're unsure what to wear or do, please ask an usher.
 
 ## A few customs
 
 - Please silence your phone and keep it put away. Our congregation asks that there be no photos or phone use in the sanctuary on Shabbat.
 - If you hear "mazel tov," it means "congratulations." Feel free to say it to Avery and the family.
-- After the service comes kiddush, the blessing over wine, then a blessing over challah and lunch in the social hall. Everyone at the service is welcome.
+- After the service comes kiddush, the blessing over wine, then a blessing over challah, a braided bread, and lunch in the social hall. Everyone at the service is welcome.
 
 ## Bringing children
 

@@ -17,7 +17,7 @@ export default {
   // itself. If every household is invited to the service, "Please join us as our daughter" and "is called to the
   // Torah as a bat mitzvah" fit too. For a teen of any gender you might write "our child" and "becomes a
   // b'mitzvah" (also called a brit mitzvah or bet mitzvah). For an adult, "Please celebrate with us as" followed
-  // by their name works. Ask your rabbi which words your congregation uses.
+  // by their name works. Ask your rabbi, tutor or community leader which words you'll use.
   hero: { before: 'Please celebrate with us as our daughter', name: 'Avery Rose Goldman', after: 'becomes a bat mitzvah' },
   hosts: 'Dana and Chris',
   contact: 'Dana or Chris',
@@ -38,7 +38,9 @@ export default {
       privateAddress: true,
       // Guests who keep Shabbat don't drive after candle lighting on Friday, shortly before sunset, or home
       // afterward. A Jewish calendar gives the time for your date and place. Start early enough for them to arrive.
-      note: 'A relaxed dinner with family and close friends to welcome Shabbat.',
+      // Guests new to a Shabbat dinner may like to know it often opens with candles and blessings over wine and
+      // challah. Say so here, or on a page with for: [shabbat].
+      note: 'A relaxed dinner with family and close friends to welcome Shabbat, the Jewish day of rest.',
     },
     {
       slug: 'service',
@@ -65,11 +67,11 @@ export default {
       date: '2027-05-16',
       // A Saturday night party starts only after Shabbat ends at nightfall, not at sunset. In late spring
       // and summer that is often after 9 PM, and later still the further north you live, which is late for
-      // a party with children. So the sample holds it on Sunday. For a Saturday night party, ask your rabbi,
-      // or look up the Havdalah time for your date and place on a Jewish calendar. Guests who keep Shabbat
-      // leave home only after that time, so start late enough for them to get there, often 45 minutes to an
-      // hour later. The sample date falls during the Omer, when some families and guests avoid music and
-      // dancing. If yours does too, ask your rabbi (guide 6, "Your events").
+      // a party with children. So the sample holds it on Sunday. For a Saturday night party, ask your rabbi or
+      // community leader, or look up the Havdalah time for your date and place on a Jewish calendar. Guests
+      // who keep Shabbat leave home only after that time, so start late enough for them to get there, often
+      // 45 minutes to an hour later. The sample date falls during the Omer, when some families and guests avoid music and
+      // dancing. If yours does too, ask your rabbi or community leader (guide 6, "Your events").
       time: '17:00',
       endTime: '21:00',
       place: 'The Quillmere Boathouse',
