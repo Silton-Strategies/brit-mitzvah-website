@@ -74,7 +74,7 @@ export default {
       // dancing. If yours does too, ask your rabbi or community leader (guide 6, "Your events").
       // The sample dates were checked against the Jewish calendar only. This one is the expected date of
       // Eid al-Adha, and it is Pentecost Sunday in Western churches. Check your dates against other faiths'
-      // days too, with the interfaith calendar guide 6 points to.
+      // days too, on an interfaith calendar (guide 6, "Your events").
       time: '17:00',
       endTime: '21:00',
       place: 'The Quillmere Boathouse',
