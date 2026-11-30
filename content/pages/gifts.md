@@ -11,9 +11,9 @@ for: [shabbat, party]
 
 Your presence is the best gift. If you'd like to give something, here are a few ideas Avery chose.
 
-- **A gift for Avery:** many guests give in multiples of 18. In Hebrew, 18 is the number value of chai, the word for life. Any amount is lovely.
+- **A gift for Avery:** many guests give a check or cash in multiples of 18, like $36 or $54. In Hebrew, 18 is the number value of chai, the word for life. Any amount is lovely.
 - **Tzedakah (giving to charity):** [a gift to the Quillmere Community Garden](https://example.com/give), Avery's mitzvah project, helps grow food for the pantry.
 
-<!-- Hosts: the sample's link goes to example.com, a stand-in address. Put the page where guests can give to your child's mitzvah project there, or take out that idea. This note doesn't show on the page. -->
+<!-- Hosts: the sample's link goes to example.com, a stand-in address. Put the page where guests can give to your child's mitzvah project there, or take out that idea. The amounts in the gift line are US dollars, so write them in your own currency if guests use another. This note doesn't show on the page. -->
 
 A card given to us after Shabbat is perfect. Shabbat, the Jewish day of rest, runs from sunset on Friday to nightfall on Saturday, and many people don't carry or write on it, so Saturday night or later is a good time.

@@ -30,7 +30,7 @@ Much of the service is in Hebrew, with English alongside. You're welcome to foll
 
 <!-- Hosts: the dress code and head-covering custom below are samples. Write the ones your synagogue asks for, for women too, since some congregations ask married women, or anyone going up to read, to cover their hair or wear a kippah or hat. Who wears a tallit differs as well. This note doesn't show on the page. -->
 
-Dressy, the way you'd dress for a daytime wedding. Many people cover their shoulders in the sanctuary. You'll find kippot (small head coverings) at the door. In our sanctuary men are asked to wear one, and anyone else is welcome to. You may also see people wearing a tallit, a prayer shawl worn at morning services. In many congregations only Jewish adults wear one, and an usher can tell you ours. If you're unsure what to wear or do, please ask an usher.
+Dressy clothes, like a suit or a dress. Many people cover their shoulders in the sanctuary. You'll find kippot (small head coverings) at the door. In our sanctuary men are asked to wear one, and anyone else is welcome to. You may also see people wearing a tallit, a prayer shawl worn at morning services. In many congregations only Jewish adults wear one, and an usher can tell you ours. If you're unsure what to wear or do, please ask an usher.
 
 ## A few customs
 

@@ -72,6 +72,9 @@ export default {
       // who keep Shabbat leave home only after that time, so start late enough for them to get there, often
       // 45 minutes to an hour later. The sample date falls during the Omer, when some families and guests avoid music and
       // dancing. If yours does too, ask your rabbi or community leader (guide 6, "Your events").
+      // The sample dates were checked against the Jewish calendar only, and this one is the expected date
+      // of Eid al-Adha. Check your dates against other faiths' days too, with the interfaith calendar
+      // guide 6 points to.
       time: '17:00',
       endTime: '21:00',
       place: 'The Quillmere Boathouse',
