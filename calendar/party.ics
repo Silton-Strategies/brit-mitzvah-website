@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//preview.invalid//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:party-2027-05-16@preview.invalid
+DTSTAMP:20261130T134259Z
+DTSTART:20270516T220000Z
+DTEND:20270517T020000Z
+SUMMARY:Avery’s Bat Mitzvah: Evening Celebration
+LOCATION:The Quillmere Boathouse\, 250 Quillmere Wharf\, Quillmere
+DESCRIPTION:Dinner\, dancing and dessert. Cocktail attire.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//preview.invalid//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:shabbat-2027-05-14@preview.invalid
+DTSTAMP:20261130T134259Z
+DTSTART:20270514T233000Z
+DTEND:20270515T020000Z
+SUMMARY:Avery’s Bat Mitzvah: Shabbat Dinner
+LOCATION:12 Example Court\, Quillmere
+DESCRIPTION:A relaxed dinner with family and close friends to welcome Shabb
+ at\, the Jewish day of rest.
+END:VEVENT
+END:VCALENDAR

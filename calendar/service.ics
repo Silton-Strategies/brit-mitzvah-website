@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//preview.invalid//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:service-2027-05-15@preview.invalid
+DTSTAMP:20261130T134259Z
+DTSTART:20270515T150000Z
+DTEND:20270515T173000Z
+SUMMARY:Avery’s Bat Mitzvah: Shabbat Morning Service
+LOCATION:Quillmere Hebrew Congregation\, 100 Quillmere Avenue\, Quillmere
+DESCRIPTION:A kiddush lunch follows in the social hall.
+END:VEVENT
+END:VCALENDAR
