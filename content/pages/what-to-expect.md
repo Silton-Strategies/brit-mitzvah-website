@@ -36,6 +36,7 @@ Dressy, the way you'd dress for a daytime wedding. Many people cover their shoul
 
 - Please silence your phone and keep it put away. Our congregation asks that there be no photos or phone use in the sanctuary on Shabbat.
 - If you hear "mazel tov," it means "congratulations." Feel free to say it to Avery and the family.
+- "Shabbat shalom" is the Shabbat greeting, and it means "a peaceful Shabbat." You'll hear it all morning, and you're welcome to say it back.
 - After the service comes kiddush, the blessing over wine, then a blessing over challah, a braided bread, and lunch in the social hall. Everyone at the service is welcome.
 
 ## Bringing children

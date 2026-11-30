@@ -66,8 +66,8 @@ export default {
       label: 'Sunday evening',
       date: '2027-05-16',
       // A Saturday night party starts only after Shabbat ends at nightfall, not at sunset. In late spring
-      // and summer that is often after 9 PM, and later still the further north you live, which is late for
-      // a party with children. So the sample holds it on Sunday. For a Saturday night party, ask your rabbi or
+      // and summer that is often after 9 PM, and later still the further you live from the equator, which
+      // is late for a party with children. So the sample holds it on Sunday. For a Saturday night party, ask your rabbi or
       // community leader, or look up the Havdalah time for your date and place on a Jewish calendar. Guests
       // who keep Shabbat leave home only after that time, so start late enough for them to get there, often
       // 45 minutes to an hour later. The sample date falls during the Omer, when some families and guests avoid music and

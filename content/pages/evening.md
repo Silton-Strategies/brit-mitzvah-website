@@ -18,7 +18,7 @@ Come celebrate with us over dinner, dancing and dessert.
 
 ## What to wear
 
-Cocktail attire. There's dancing, so bring shoes you can move in.
+Cocktail attire, which means dressy clothes, like a suit or a cocktail dress. Traditional and cultural dress is warmly welcome too. There's dancing, so bring shoes you can move in.
 
 ## Bringing children
 
